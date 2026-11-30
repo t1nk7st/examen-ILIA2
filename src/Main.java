@@ -4,7 +4,7 @@ import java.util.List;
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("Gimnasio FitMar v2.0");
+        System.out.println("Gimnasio FitMar v2.0 - Centro Dénia");
 
         List<Tarifa> socios = new ArrayList<>();
         socios.add(new TarifaBasica("S-101", 30));
